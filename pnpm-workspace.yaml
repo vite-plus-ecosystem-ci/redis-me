@@ -21,8 +21,8 @@ overrides:
 patchedDependencies:
   java-object-serialization@0.1.2: patches/java-object-serialization@0.1.2.patch
 catalog:
-  vite: npm:@voidzero-dev/vite-plus-core@8.3.8001
-  vite-plus: 1.8.0
+  vite: npm:@voidzero-dev/vite-plus-core@0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5
+  vite-plus: 0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5
 peerDependencyRules:
   allowAny:
     - vite
