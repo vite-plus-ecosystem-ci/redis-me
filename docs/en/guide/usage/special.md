@@ -1,6 +1,6 @@
 # Special Features
 
-RedisME is a distinctive modern RDM, built around the real scenarios and pain points of development and operations.
+RedisME is a distinctive modern Redis desktop client, built around the real scenarios and pain points of development and operations.
 
 ## Dynamic switching between read-only/writable modes
 
@@ -165,3 +165,8 @@ RedisME is a distinctive modern RDM, built around the real scenarios and pain po
 2. A raw copy uses `DUMP` and `RESTORE` and keeps the internal encoding. Writing by type rebuilds keys with `SET`, `HSET`, and similar commands, which is more reliable across versions.
 
 ![transfer](../../../public/images/special/transfer.png)
+
+## Downloads
+
+- Website: `https://www.hepengju.com`
+- Source: `https://github.com/hepengju/redis-me`

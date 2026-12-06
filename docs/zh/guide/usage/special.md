@@ -1,6 +1,6 @@
 # 特色功能
 
-RedisME 是立足开发与运维的真实场景与痛点，打造的一款极具特色的现代 RDM。
+RedisME 是立足开发与运维的真实场景与痛点，打造的一款极具特色的现代 Redis 桌面客户端。
 
 ## 只读/可写模式动态切换
 
@@ -165,3 +165,8 @@ RedisME 是立足开发与运维的真实场景与痛点，打造的一款极具
 2. 原样复制使用 `DUMP`、`RESTORE`，保留内部编码。类型写入按 String、Hash 等重新写入，跨版本更稳。
 
 ![transfer](../../../public/images/special/transfer.png)
+
+## 下载地址
+
+- 官网：`https://www.hepengju.com`
+- 源码：`https://github.com/hepengju/redis-me`
