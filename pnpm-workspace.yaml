@@ -21,8 +21,8 @@ overrides:
 patchedDependencies:
   java-object-serialization@0.1.2: patches/java-object-serialization@0.1.2.patch
 catalog:
-  vite: npm:@voidzero-dev/vite-plus-core@8.3.8001
-  vite-plus: 1.8.0
+  vite: npm:@voidzero-dev/vite-plus-core@0.0.0-commit.190ba127c73fc0ed47e8a6cf02f5861ca93054f7
+  vite-plus: 0.0.0-commit.190ba127c73fc0ed47e8a6cf02f5861ca93054f7
 peerDependencyRules:
   allowAny:
     - vite
@@ -49,3 +49,4 @@ minimumReleaseAgeExclude:
   - '@intlify/*'
   - '@vitejs/plugin-vue'
   - vue-i18n
+  - yuku@0.30.1
